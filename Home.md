@@ -1,0 +1,1 @@
+We need to make a chat for this project. like skype, facebook, or something.. google talk? 
